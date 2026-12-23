@@ -26900,7 +26900,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6ImJl
 <li><code>filter(!is.na(sic3), !is.na(sic3_peer))</code> keeps the rows where both codes are there. The comma means “and”.</li>
 <li><code>filter(mine != partner, is.na(settled_label))</code> keeps the rows where the two labels differ <strong>and</strong> no settled label has been written yet.</li>
 <li><code>replace_na(&quot;unreadable&quot;)</code> writes the text <code>&quot;unreadable&quot;</code> in place of each <code>NA</code>. In Lab 11 the gap means the model gave an answer the code could not read, so counting it as a wrong answer is a defensible choice, and the lab says so.</li>
-<li><code>NA_real_</code> is an <code>NA</code> that stands for a missing number. <code>if_else()</code> needs both of its answers to be the same kind, so a number column gets <code>NA_real_</code>. <em>R basics 13</em> covers <code>if_else()</code>.</li>
+<li><code>NA_real_</code> is an <code>NA</code> that stands for a missing number. <code>if_else()</code> needs both of its answers to be the same kind, so a number column gets <code>NA_real_</code>. <em>R basics 17</em> covers <code>if_else()</code>.</li>
 <li>In Lab 12, <code>NA</code> in a table of Item 1A sizes means “there is no Item 1A for that company and year: either the 10-K did not arrive, or <code>extract_items()</code> could not find Item 1A in it.”</li>
 </ul>
 </section>
