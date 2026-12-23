@@ -26410,7 +26410,7 @@ code { color: #000e54; }
 <li>doing the same thing to every answer with <code>map_chr()</code>;</li>
 <li>checking a quote against a passage, and checking that two columns are identical.</li>
 </ul>
-<p>Every grey box is real R. Press <strong>Run Code</strong>. The first box loads five packages and can take a little while.</p>
+<p>Every grey box is real R. Press <strong>Run Code</strong>. Where a box has a blank, <code>______</code>, delete all of the underscores and type your answer in their place. The first box loads five packages and can take a little while.</p>
 <div class="cell">
 <div>
 <div id="webr-1" class="exercise-cell">
@@ -26525,6 +26525,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6Imlz
 </div>
 <div class="try">
 <p><strong>Try it.</strong> Write a small function that returns the label from a parsed answer, or <code>NA_character_</code> (an <code>NA</code> that stands for missing text) if there is none. Then test it on <code>parsed</code> and on <code>extract</code>, which has no label.</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_null">
 <div>
@@ -26630,6 +26631,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6ImFu
 <p>Two of the five have no label: answer 3, which R cannot read, and answer 4, which is readable JSON with <code>null</code> for its label.</p>
 <div class="try">
 <p><strong>Try it.</strong> Keep the answers that have a label <strong>and</strong> whose label is not <code>&quot;positive&quot;</code>.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_not_positive">
 <div>
@@ -26653,6 +26655,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlLCJleGVyY2lzZSI6
 <p><code>map_chr()</code> has relatives for other kinds of result: <code>map_dbl()</code> for numbers and <code>map_lgl()</code> for <code>TRUE</code> and <code>FALSE</code>. Base R has the same idea in <code>vapply()</code>, which the lab’s helpers use: <code>vapply(x, f, character(1))</code> runs <code>f</code> on each item of <code>x</code> and insists on one piece of text from each.</p>
 <div class="try">
 <p><strong>Try it.</strong> Add a sixth answer whose label is <code>&quot;Positive.&quot;</code>, with a full stop. What does <code>label_or_na()</code> give for it? Would <code>label == &quot;positive&quot;</code> count it as positive?</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_map">
 <div>

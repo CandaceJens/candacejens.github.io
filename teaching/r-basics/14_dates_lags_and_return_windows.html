@@ -26410,7 +26410,7 @@ code { color: #000e54; }
 <li>the return over some of those days, compounded with <code>prod()</code>, minus the market’s;</li>
 <li>splitting rows into two groups at the median.</li>
 </ul>
-<p>Every grey box is real R. Press <strong>Run Code</strong>. The first box loads two packages and can take a little while.</p>
+<p>Every grey box is real R. Press <strong>Run Code</strong>. Where a box has a blank, <code>______</code>, delete all of the underscores and type your answer in their place. The first box loads two packages and can take a little while.</p>
 <div class="cell">
 <div>
 <div id="webr-1" class="exercise-cell">
@@ -26461,6 +26461,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6Inll
 <p>Three calendar days after Wednesday, March 4 is a Saturday, when the market is closed. To find the next <strong>trading day</strong>, adding days does not work. Look up the next date in a table of prices, as later on this page.</p>
 <div class="try">
 <p><strong>Try it.</strong> A company’s fiscal year ended on June 30, 2025 and it filed its 10-K on August 14, 2025. How many days after the end of its fiscal year did it file, and on which day of the week?</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_days">
 <div>
@@ -26527,6 +26528,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InBh
 <p>The first 10-K of each company has <code>NA</code> in <code>year_before</code>, so the test gives <code>NA</code> and <code>filter()</code> drops the row. <code>BORE 2025</code> fails the test, because 2025 − 2023 is 2.</p>
 <div class="try">
 <p><strong>Try it.</strong> List the rows the check drops: those with no previous 10-K, <strong>or</strong> whose previous 10-K is not from the year before. <code>pairs</code> now holds only the rows that passed, so the box starts again from <code>tenks</code>.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_dropped">
 <div>
@@ -26552,6 +26554,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlLCJleGVyY2lzZSI6
 </div>
 <div class="try">
 <p><strong>Try it.</strong> Run the <code>lag()</code> step without <code>group_by()</code> and <code>ungroup()</code>. What does the first Borealis row get as its previous 10-K?</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_lag">
 <div>
@@ -26681,6 +26684,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 <p><code>days</code> counts the returns that went into each number. If the data end before the last day of the window, <code>days</code> comes out short. A short window is a different measurement from a full one, so check <code>days</code> before comparing filings.</p>
 <div class="try">
 <p><strong>Try it.</strong> Hold until the close of day 6 instead of day 4. Which filing has a short <code>days</code>, and why?</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_window">
 <div>

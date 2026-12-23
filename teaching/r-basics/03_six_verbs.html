@@ -26405,7 +26405,7 @@ code { color: #000e54; }
 <h2 class="anchored" data-anchor-id="before-you-start">Before you start</h2>
 <p>This page picks up where <em>R basics 2</em> left off. You should already know what a tibble is, how the pipe <code>%&gt;%</code> works, and what <code>select()</code>, <code>mutate()</code> and <code>filter()</code> do.</p>
 <p>Lab 1 uses six functions from the dplyr package that you will use in every lab: <code>filter()</code>, <code>select()</code>, <code>mutate()</code>, <code>arrange()</code>, <code>summarise()</code> and <code>group_by()</code>. They are often called <strong>verbs</strong>, because each one does one thing to a table. This page goes through them one at a time, on a small table of daily stock returns.</p>
-<p>Every grey box is real R. Press <strong>Run Code</strong>. The first box loads two packages and can take a little while.</p>
+<p>Every grey box is real R. Press <strong>Run Code</strong>. Where a box has a blank, <code>______</code>, delete all of the underscores and type your answer in their place. The first box loads two packages and can take a little while.</p>
 <div class="cell">
 <div>
 <div id="webr-1" class="exercise-cell">
@@ -26462,6 +26462,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 <p>Several tests inside <code>filter()</code>, separated by commas, must <strong>all</strong> be true for a row to be kept.</p>
 <div class="try">
 <p><strong>Try it.</strong> Keep Cygnus’s days with a return below zero.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_filter">
 <div>
@@ -26543,6 +26544,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 <p>The first keeps seven rows: all five of Acme’s, and Borealis’s two falls. The second keeps four: the two falls for each company. The brackets say which tests belong together.</p>
 <div class="try">
 <p><strong>Try it.</strong> Keep the days when Acme or Cygnus rose by more than 2%.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_filter_or">
 <div>
@@ -26608,6 +26610,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 </div>
 <div class="try">
 <p><strong>Try it.</strong> Which company had the best single day, and on which date?</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_best">
 <div>
@@ -26663,6 +26666,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 <p>Cygnus has the largest standard deviation and Borealis the smallest.</p>
 <div class="try">
 <p><strong>Try it.</strong> For each company, find its best day’s return and its worst day’s return.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_group">
 <div>
@@ -26717,6 +26721,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InJl
 <p>To see what each line does, run the chain one line at a time: run the first two lines, then the first three, and so on. Leave off the <code>%&gt;%</code> at the end of the last line you keep.</p>
 <div class="try">
 <p><strong>Try it.</strong> The <strong>Sharpe ratio</strong> is a stock’s average return above the risk-free rate, divided by its standard deviation. The first line turns a risk-free rate of 4.24% a year into a daily rate, over 252 trading days in a year. Add a column <code>sharpe</code> and sort the companies from the largest Sharpe ratio to the smallest.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_sharpe">
 <div>

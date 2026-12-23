@@ -26405,7 +26405,7 @@ code { color: #000e54; }
 <h2 class="anchored" data-anchor-id="before-you-start">Before you start</h2>
 <p>This page picks up where <em>R basics 3</em> left off. You should already know how to make a tibble and how to use <code>filter()</code>, <code>mutate()</code> and <code>summarise()</code> with the pipe.</p>
 <p>In Lab 2 you download a company’s 10-K and work with its text. This page covers the R for that: text as <strong>strings</strong>, the stringr functions that measure, search and change strings, a few simple patterns, and splitting text into one row per word.</p>
-<p>Every grey box is real R. Press <strong>Run Code</strong>. The first box loads four packages and can take a minute.</p>
+<p>Every grey box is real R. Press <strong>Run Code</strong>. Where a box has a blank, <code>______</code>, delete all of the underscores and type your answer in their place. The first box loads four packages and can take a minute.</p>
 <div class="cell">
 <div>
 <div id="webr-1" class="exercise-cell">
@@ -26502,6 +26502,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6InN0
 <p>A pattern also matches inside a longer word: <code>&quot;loss&quot;</code> matches “losses”, and also “glossary”. After a search, read some of what it caught.</p>
 <div class="try">
 <p><strong>Try it.</strong> Which sentences mention “risk”, whether or not it starts with a capital letter?</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_detect">
 <div>
@@ -26525,6 +26526,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlLCJleGVyY2lzZSI6
 <p><code>sum()</code> counts the <code>TRUE</code>s, as in <em>R basics 1</em>. Inside a table, the same idea goes in <code>summarise()</code>. <code>filing</code> below is a table with one row per sentence.</p>
 <div class="try">
 <p><strong>Try it.</strong> How many of the five sentences mention cybersecurity? Fill in the blank.</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_count">
 <div>
@@ -26581,6 +26583,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6ImFt
 <p>The third amount shows the difference: <code>str_replace()</code> left one comma in it.</p>
 <div class="try">
 <p><strong>Try it.</strong> Remove every comma, then turn the result into numbers with <code>as.numeric()</code> and add them up.</p>
+<p><em>Delete the <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_replace">
 <div>
@@ -26668,6 +26671,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlfSwiY29kZSI6ImZp
 <p>Numbers are tokens too. Lab 2 drops them with the pattern from the last section. <code>!</code> in front of a test means <strong>not</strong>: it turns each <code>TRUE</code> into <code>FALSE</code> and each <code>FALSE</code> into <code>TRUE</code>.</p>
 <div class="try">
 <p><strong>Try it.</strong> Keep the words that are <strong>not</strong> numbers.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_numbers">
 <div>
@@ -26689,6 +26693,7 @@ eyJhdHRyIjp7ImF1dG9ydW4iOmZhbHNlLCJlZGl0Ijp0cnVlLCJldmFsIjp0cnVlLCJleGVyY2lzZSI6
 </div>
 <div class="try">
 <p><strong>Try it.</strong> Keep the words that are not numbers <strong>and</strong> are longer than two letters. Both tests must be true.</p>
+<p><em>Delete each <code>______</code> and type your answer in its place.</em></p>
 </div>
 <div class="cell" data-exercise="ex_not_and">
 <div>
